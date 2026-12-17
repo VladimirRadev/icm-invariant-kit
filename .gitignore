@@ -1,0 +1,5 @@
+# Foundry build output
+out/
+cache/
+broadcast/
+# lib/ is not ignored: icm-services and forge-std are pinned git submodules there
